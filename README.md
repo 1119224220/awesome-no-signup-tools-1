@@ -2,7 +2,7 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](https://github.com/amardeeplakshkar/awesome-no-signup-tools/pulls)
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/entries-53-orange.svg)]()
+[![Entries](https://img.shields.io/badge/entries-55-orange.svg)]()
 
 > A curated list of tools you can use instantly - no account, no sign-up, no credit card. One line per entry.
 
@@ -36,6 +36,7 @@ Everyone hates creating an account just to convert a file or remove a background
 | [Hannes Free Music Tools](https://hannes-software.com/tools/) | Eight browser music tools with MIDI and SVG export and no account |
 | [Slatebox](https://slatebox.com/) | Free open-source team canvas for diagrams, mind maps and presentations - guests join and edit without an account |
 | [Free Audio Editor](https://freeaudioeditor.online) | Trim, cut, merge and convert audio in the browser with nothing uploaded, no signup |
+| [Normal Map Generator](https://normal-map-generator.org) | Turn a height map, photo or pixel-art sprite into OpenGL or DirectX normal maps in the browser, free with no account |
 
 ## Convert and Fix
 | Tool | What it does |
@@ -80,6 +81,7 @@ Everyone hates creating an account just to convert a file or remove a background
 | [List Randomizer](https://list-randomizer.org) | Shuffle lists, pick winners with alternates and make even groups in the browser, no account |
 | [AutoCat Dev Tools](https://autocatsol.com/dev/) | 32 developer utilities that run in the tab - JSON format, JWT decode, cron next runs, PDF merge, diff, regex - nothing uploaded, no account |
 | [Sortpair](https://sortpair.com/) | Rank any list by picking between two options at a time, free with no account |
+| [PaneTool](https://panetool.com) | 228 free browser tools for images, video, timers and dev tasks that run locally with no account or uploads |
 
 ## Contributing
 
