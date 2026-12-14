@@ -2,7 +2,7 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](https://github.com/amardeeplakshkar/awesome-no-signup-tools/pulls)
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/entries-55-orange.svg)]()
+[![Entries](https://img.shields.io/badge/entries-56-orange.svg)]()
 
 > A curated list of tools you can use instantly - no account, no sign-up, no credit card. One line per entry.
 
@@ -82,6 +82,7 @@ Everyone hates creating an account just to convert a file or remove a background
 | [AutoCat Dev Tools](https://autocatsol.com/dev/) | 32 developer utilities that run in the tab - JSON format, JWT decode, cron next runs, PDF merge, diff, regex - nothing uploaded, no account |
 | [Sortpair](https://sortpair.com/) | Rank any list by picking between two options at a time, free with no account |
 | [PaneTool](https://panetool.com) | 228 free browser tools for images, video, timers and dev tasks that run locally with no account or uploads |
+| [DigiPocket Tools](https://digipockettools.com/) | 91 free browser tools and calculators that run on your device - no sign-up, no account, no usage limit |
 
 ## Contributing
 
