@@ -1,18 +1,19 @@
-# awesome-no-signup-tools 🛠️
+# 🛠️ Awesome No Sign-Up Tools - Free Online Tools With No Account Needed
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](https://github.com/amardeeplakshkar/awesome-no-signup-tools/pulls)
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
 [![Entries](https://img.shields.io/badge/entries-56-orange.svg)]()
 
-> A curated list of tools you can use instantly - no account, no sign-up, no credit card. One line per entry.
+> No sign-up tools: 56 free online tools you can use instantly - no account, no sign-up, no credit card. Entries verified before listing, one line each.
 
 ## Why This List
-Everyone hates creating an account just to convert a file or remove a background. This list is instantly shareable, has almost no direct competition as an awesome list, and every entry is fun to try.
+Everyone hates creating an account just to convert a file or remove a background. This list collects 56 free browser tools that work the moment you open them - no account, no sign-up, no credit card - covering photo editing, file conversion and everyday utilities. Each entry is verified to work without signing up before it is listed.
 
 ## Contents
 - [Edit and Create](#edit-and-create)
 - [Convert and Fix](#convert-and-fix)
 - [Quick Utilities](#quick-utilities)
+- [Related Lists](#related-lists)
 - [Contributing](#contributing)
 - [License](#license)
 
@@ -28,7 +29,7 @@ Everyone hates creating an account just to convert a file or remove a background
 | [YouTube Banner Lab](https://antoniocamerino.com/en/youtube-banner-lab) | YouTube banner maker with mobile, desktop and TV safe-area previews and local export, free with no signup or watermark |
 | [Remove Silence](https://removesilence.app) | Removes pauses from audio and video in your browser with nothing uploaded - free for recordings up to 3 minutes, no account |
 | [Olumino](https://olumino.app/) | Browser flashcards and notes with FSRS spaced repetition - free without an account |
- | [guitarist.tools](https://guitarist.tools) | Free open-source guitar practice studio with tab editing, stem separation and amp rigs in the browser |
+| [guitarist.tools](https://guitarist.tools) | Free open-source guitar practice studio with tab editing, stem separation and amp rigs in the browser |
 | [BitsWorkbench](https://bitsworkbench.org/) | Free classroom coding workbench for Blocks and Python with no logins |
 | [ClipKing.pro](https://clipking.pro/trim-video) | Trim videos in your browser - no upload, no sign-up, no watermark  |
 | [Doc Tool Shed purchase order](https://doctoolshed.com/purchase-order/) | Prepare a purchase order with supplier details and item quantities in the browser without signing up. |
@@ -83,6 +84,19 @@ Everyone hates creating an account just to convert a file or remove a background
 | [Sortpair](https://sortpair.com/) | Rank any list by picking between two options at a time, free with no account |
 | [PaneTool](https://panetool.com) | 228 free browser tools for images, video, timers and dev tasks that run locally with no account or uploads |
 | [DigiPocket Tools](https://digipockettools.com/) | 91 free browser tools and calculators that run on your device - no sign-up, no account, no usage limit |
+
+## Related Lists
+
+- [awesome-free-dev-tools](https://github.com/amardeeplakshkar/awesome-free-dev-tools) - Free developer tools, no credit card required
+- [awesome-free-ai-tools](https://github.com/amardeeplakshkar/awesome-free-ai-tools) - Free AI tools that are not chatbots
+- [awesome-free-design-resources](https://github.com/amardeeplakshkar/awesome-free-design-resources) - Free photos, icons, fonts and illustrations
+- [awesome-browser-extensions](https://github.com/amardeeplakshkar/awesome-browser-extensions) - Browser extensions that are actually useful
+- [awesome-free-hosting](https://github.com/amardeeplakshkar/awesome-free-hosting) - Free hosting for side projects
+- [awesome-open-source-alternatives](https://github.com/amardeeplakshkar/awesome-open-source-alternatives) - Open-source alternatives to paid software
+- [awesome-github-profile-tools](https://github.com/amardeeplakshkar/awesome-github-profile-tools) - Tools to make a great GitHub profile
+- [awesome-weekend-project-ideas](https://github.com/amardeeplakshkar/awesome-weekend-project-ideas) - Project ideas you can finish this weekend
+- [awesome-free-llm-apis](https://github.com/amardeeplakshkar/awesome-free-llm-apis) - Permanently free LLM APIs, no credit card required
+- [awesome-ai-image-editing-tools](https://github.com/amardeeplakshkar/awesome-ai-image-editing-tools) - AI image editing models and tools
 
 ## Contributing
 
