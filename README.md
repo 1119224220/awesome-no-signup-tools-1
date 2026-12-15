@@ -2,12 +2,12 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](https://github.com/amardeeplakshkar/awesome-no-signup-tools/pulls)
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/entries-56-orange.svg)]()
+[![Entries](https://img.shields.io/badge/entries-57-orange.svg)]()
 
-> No sign-up tools: 56 free online tools you can use instantly - no account, no sign-up, no credit card. Entries verified before listing, one line each.
+> No sign-up tools: 57 free online tools you can use instantly - no account, no sign-up, no credit card. Entries verified before listing, one line each.
 
 ## Why This List
-Everyone hates creating an account just to convert a file or remove a background. This list collects 56 free browser tools that work the moment you open them - no account, no sign-up, no credit card - covering photo editing, file conversion and everyday utilities. Each entry is verified to work without signing up before it is listed.
+Everyone hates creating an account just to convert a file or remove a background. This list collects 57 free browser tools that work the moment you open them - no account, no sign-up, no credit card - covering photo editing, file conversion and everyday utilities. Each entry is verified to work without signing up before it is listed.
 
 ## Contents
 - [Edit and Create](#edit-and-create)
@@ -84,6 +84,7 @@ Everyone hates creating an account just to convert a file or remove a background
 | [Sortpair](https://sortpair.com/) | Rank any list by picking between two options at a time, free with no account |
 | [PaneTool](https://panetool.com) | 228 free browser tools for images, video, timers and dev tasks that run locally with no account or uploads |
 | [DigiPocket Tools](https://digipockettools.com/) | 91 free browser tools and calculators that run on your device - no sign-up, no account, no usage limit |
+| [Pocket Tools](https://pockettools.in) | 64 free browser tools for PDFs, photos, invoices and developer tasks that run on your device and work offline - no account, no uploads |
 
 ## Related Lists
 
