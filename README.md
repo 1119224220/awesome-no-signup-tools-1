@@ -2,12 +2,12 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](https://github.com/amardeeplakshkar/awesome-no-signup-tools/pulls)
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/entries-58-orange.svg)]()
+[![Entries](https://img.shields.io/badge/entries-60-orange.svg)]()
 
-> No sign-up tools: 58 free online tools you can use instantly - no account, no sign-up, no credit card. Entries verified before listing, one line each.
+> No sign-up tools: 60 free online tools you can use instantly - no account, no sign-up, no credit card. Entries verified before listing, one line each.
 
 ## Why This List
-Everyone hates creating an account just to convert a file or remove a background. This list collects 58 free browser tools that work the moment you open them - no account, no sign-up, no credit card - covering photo editing, file conversion and everyday utilities. Each entry is verified to work without signing up before it is listed.
+Everyone hates creating an account just to convert a file or remove a background. This list collects 60 free browser tools that work the moment you open them - no account, no sign-up, no credit card - covering photo editing, file conversion and everyday utilities. Each entry is verified to work without signing up before it is listed.
 
 ## Contents
 - [Edit and Create](#edit-and-create)
@@ -38,6 +38,7 @@ Everyone hates creating an account just to convert a file or remove a background
 | [Slatebox](https://slatebox.com/) | Free open-source team canvas for diagrams, mind maps and presentations - guests join and edit without an account |
 | [Free Audio Editor](https://freeaudioeditor.online) | Trim, cut, merge and convert audio in the browser with nothing uploaded, no signup |
 | [Normal Map Generator](https://normal-map-generator.org) | Turn a height map, photo or pixel-art sprite into OpenGL or DirectX normal maps in the browser, free with no account |
+| [HotTakeChart](https://hottakechart.com) | Turn any topic into a 2x2 quadrant chart and export it as a HD PNG or animated short video, free with no sign-up | |
 
 ## Convert and Fix
 | Tool | What it does |
@@ -86,6 +87,7 @@ Everyone hates creating an account just to convert a file or remove a background
 | [DigiPocket Tools](https://digipockettools.com/) | 91 free browser tools and calculators that run on your device - no sign-up, no account, no usage limit |
 | [Pocket Tools](https://pockettools.in) | 64 free browser tools for PDFs, photos, invoices and developer tasks that run on your device and work offline - no account, no uploads |
 | [Temporary Mail](https://mail.4w.ink/) | Free disposable email inbox with random or custom addresses, multiple domains and automatic expiry, no sign-up |
+| [AllOnDevice](https://allondevice.app/) | 512 free browser tools for PDFs, images, text and data that run entirely on your device - no sign-up, no uploads, no watermarks | |
 
 ## Related Lists
 
