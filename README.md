@@ -88,6 +88,7 @@ Everyone hates creating an account just to convert a file or remove a background
 | [Pocket Tools](https://pockettools.in) | 64 free browser tools for PDFs, photos, invoices and developer tasks that run on your device and work offline - no account, no uploads |
 | [Temporary Mail](https://mail.4w.ink/) | Free disposable email inbox with random or custom addresses, multiple domains and automatic expiry, no sign-up |
 | [AllOnDevice](https://allondevice.app/) | 512 free browser tools for PDFs, images, text and data that run entirely on your device - no sign-up, no uploads, no watermarks | |
+| [Whatnot Fee Calculator](https://whatnot-fee-calculator-fawn.vercel.app/) | Free Whatnot seller fee calculator using tiered commission by category and price, plus payment processing, to show exactly what sellers keep per sale. |
 
 ## Related Lists
 
