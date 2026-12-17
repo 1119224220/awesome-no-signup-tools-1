@@ -90,6 +90,7 @@ Everyone hates creating an account just to convert a file or remove a background
 | [Pocket Tools](https://pockettools.in) | 64 free browser tools for PDFs, photos, invoices and developer tasks that run on your device and work offline - no account, no uploads |
 | [Temporary Mail](https://mail.4w.ink/) | Free disposable email inbox with random or custom addresses, multiple domains and automatic expiry, no sign-up |
 | [AllOnDevice](https://allondevice.app/) | 512 free browser tools for PDFs, images, text and data that run entirely on your device - no sign-up, no uploads, no watermarks | |
+| [HYROX Training Plan Generator](https://hyrox-training-plan-sepia.vercel.app/) | Free HYROX training plan generator building four, eight or twelve week plans by level and training days, with a finish time estimator. |
 | [Generator Size Calculator](https://generator-size-calculator-sigma.vercel.app/) | Free generator size calculator that totals running and starting watts for selected home appliances and recommends the generator size class you need. |
 | [Whatnot Fee Calculator](https://whatnot-fee-calculator-fawn.vercel.app/) | Free Whatnot seller fee calculator using tiered commission by category and price, plus payment processing, to show exactly what sellers keep per sale. |
 | [Health Vietnam](https://healthvietnam.com/en/tools) | Free browser-private clinical, nutrition, and lab-conversion calculators in 8 languages, no sign-up or data uploads |
