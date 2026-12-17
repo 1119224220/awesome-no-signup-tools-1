@@ -90,6 +90,7 @@ Everyone hates creating an account just to convert a file or remove a background
 | [Pocket Tools](https://pockettools.in) | 64 free browser tools for PDFs, photos, invoices and developer tasks that run on your device and work offline - no account, no uploads |
 | [Temporary Mail](https://mail.4w.ink/) | Free disposable email inbox with random or custom addresses, multiple domains and automatic expiry, no sign-up |
 | [AllOnDevice](https://allondevice.app/) | 512 free browser tools for PDFs, images, text and data that run entirely on your device - no sign-up, no uploads, no watermarks | |
+| [EU EPR Cost Calculator](https://eu-epr-cost-calculator-azure.vercel.app/) | Compare EU packaging EPR registration and eco-fee costs by country, no sign-up |
 | [US Soccer Coaching License Pathway](https://soccer-coaching-license-two.vercel.app/) | Free guide to US soccer coaching licenses from Grassroots to Pro, with requirements, course lengths, real fees and a pathway finder tool. |
 | [HYROX Training Plan Generator](https://hyrox-training-plan-sepia.vercel.app/) | Free HYROX training plan generator building four, eight or twelve week plans by level and training days, with a finish time estimator. |
 | [Generator Size Calculator](https://generator-size-calculator-sigma.vercel.app/) | Free generator size calculator that totals running and starting watts for selected home appliances and recommends the generator size class you need. |
