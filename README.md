@@ -55,6 +55,7 @@ Everyone hates creating an account just to convert a file or remove a background
 | [CiteFolio](https://cite.alloymemo.com/tools/bibtex-to-obsidian) | Convert BibTeX records into Obsidian literature notes in the browser with no sign-up |
 | [Photo Tool Shed WebP to PNG](https://phototoolshed.com/webp-to-png/) | Convert WebP images to PNG in the browser without uploading them. |
 | [FolioCraft](https://foliocraftpdf.com/) | Free PDF and image tools that run locally in the browser, no uploads, sign-up or watermark |
+| [Free Unit Converter](https://free-unit-converter.web-free.site/) | Convert length, mass, temperature, volume and more across 17 categories and 200+ units in the browser, no sign-up |
 
 ## Quick Utilities
 | Tool | What it does |
@@ -80,6 +81,7 @@ Everyone hates creating an account just to convert a file or remove a background
 | [analyser.dev](https://analyser.dev) | Check any page for speed, SEO and AI-search readiness and get scores plus the top fixes, free with no account. |
 | [Device Tool Shed Dead Pixel Test](https://devicetoolshed.com/dead-pixel-test/) | Display solid colors to check a screen for dead or stuck pixels. |
 | [Seller Tool Shed Barcode Generator](https://sellertoolshed.com/barcode-generator/) | Generate Code 128, UPC and EAN barcodes in the browser and export them as SVG or PNG. |
+| [SpokesX Short-Form Video Safe-Zone Checker](https://www.spokesx.com/tools/short-form-video-specs-checker) | Preview 9:16 TikTok, Reels and YouTube Shorts UI overlays, subtitle safe zones and caption fold truncation in the browser with no sign-up |
 | [Hyperliquid Whale Radar](https://zerobox.fastmesh.dev/app/whale-copy-radar) | Track live Hyperliquid Mainnet top-PnL whales, open perp positions and proportional mirror position sizes in the browser with no sign-up |
 | [QR Code Shed](https://qrcodeshed.com/qr-code-scanner/) | Read the contents of a QR code from a saved image or camera without an account. |
 | [List Randomizer](https://list-randomizer.org) | Shuffle lists, pick winners with alternates and make even groups in the browser, no account |
@@ -98,6 +100,7 @@ Everyone hates creating an account just to convert a file or remove a background
 | [Whatnot Fee Calculator](https://whatnot-fee-calculator-fawn.vercel.app/) | Free Whatnot seller fee calculator using tiered commission by category and price, plus payment processing, to show exactly what sellers keep per sale. |
 | [Health Vietnam](https://healthvietnam.com/en/tools) | Free browser-private clinical, nutrition, and lab-conversion calculators in 8 languages, no sign-up |
 | [Mondzeichen-Rechner](https://sternzeichenrechner.de/mondzeichen-berechnen) | Find the zodiac sign of the Moon for a date of birth, birth time optional, in German, no account |
+| [MaxGrowth AI Crawler Checker](https://maxgrowth.ai/en/research/ai-crawler-checker.html) | Free browser tool to audit live robots.txt and /llms.txt access rules across 22 AI search and training crawlers (OAI-SearchBot, GPTBot, ClaudeBot, PerplexityBot), no sign-up required |
 
 ## Related Lists
 
