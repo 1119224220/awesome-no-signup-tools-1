@@ -97,6 +97,7 @@ Everyone hates creating an account just to convert a file or remove a background
 | [Generator Size Calculator](https://generator-size-calculator-sigma.vercel.app/) | Free generator size calculator that totals running and starting watts for selected home appliances and recommends the generator size class you need. |
 | [Whatnot Fee Calculator](https://whatnot-fee-calculator-fawn.vercel.app/) | Free Whatnot seller fee calculator using tiered commission by category and price, plus payment processing, to show exactly what sellers keep per sale. |
 | [Health Vietnam](https://healthvietnam.com/en/tools) | Free browser-private clinical, nutrition, and lab-conversion calculators in 8 languages, no sign-up |
+| [Mondzeichen-Rechner](https://sternzeichenrechner.de/mondzeichen-berechnen) | Find the zodiac sign of the Moon for a date of birth, birth time optional, in German, no account |
 
 ## Related Lists
 
