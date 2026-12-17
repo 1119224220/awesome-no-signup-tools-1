@@ -2,12 +2,12 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](https://github.com/amardeeplakshkar/awesome-no-signup-tools/pulls)
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/entries-73-orange.svg)]()
+[![Entries](https://img.shields.io/badge/entries-74-orange.svg)]()
 
-> No sign-up tools: 73 free online tools you can use instantly - no account, no sign-up, no credit card. Entries verified before listing, one line each.
+> No sign-up tools: 74 free online tools you can use instantly - no account, no sign-up, no credit card. Entries verified before listing, one line each.
 
 ## Why This List
-Everyone hates creating an account just to convert a file or remove a background. This list collects 73 free browser tools that work the moment you open them - no account, no sign-up, no credit card - covering photo editing, file conversion and everyday utilities. Each entry is verified to work without signing up before it is listed.
+Everyone hates creating an account just to convert a file or remove a background. This list collects 74 free browser tools that work the moment you open them - no account, no sign-up, no credit card - covering photo editing, file conversion and everyday utilities. Each entry is verified to work without signing up before it is listed.
 
 ## Contents
 - [Edit and Create](#edit-and-create)
@@ -25,7 +25,7 @@ Everyone hates creating an account just to convert a file or remove a background
 | [tldraw](https://www.tldraw.com/) | A tiny whiteboard you can just open and draw on |
 | [Remove.bg](https://www.remove.bg/) | Remove image backgrounds in one click |
 | [Coolors](https://coolors.co/) | Generate colour palettes instantly |
-| [GetResizer](https://getresizer.com) | Resize, compress and convert images fully in-browser — no upload, no account, no watermark |
+| [GetResizer](https://getresizer.com) | Resize, compress and convert images fully in-browser - no upload, no account, no watermark |
 | [Unsplash](https://unsplash.com/) | Download free high-resolution stock photos |
 | [YouTube Banner Lab](https://antoniocamerino.com/en/youtube-banner-lab) | YouTube banner maker with mobile, desktop and TV safe-area previews and local export, free with no signup or watermark |
 | [Remove Silence](https://removesilence.app) | Removes pauses from audio and video in your browser with nothing uploaded - free for recordings up to 3 minutes, no account |
