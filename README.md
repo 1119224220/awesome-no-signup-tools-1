@@ -55,6 +55,7 @@ Everyone hates creating an account just to convert a file or remove a background
 | [CiteFolio](https://cite.alloymemo.com/tools/bibtex-to-obsidian) | Convert BibTeX records into Obsidian literature notes in the browser with no sign-up |
 | [Photo Tool Shed WebP to PNG](https://phototoolshed.com/webp-to-png/) | Convert WebP images to PNG in the browser without uploading them. |
 | [FolioCraft](https://foliocraftpdf.com/) | Free PDF and image tools that run locally in the browser, no uploads, sign-up or watermark |
+| [Free Unit Converter](https://free-unit-converter.web-free.site/) | Convert length, mass, temperature, volume and more across 17 categories and 200+ units in the browser, no sign-up |
 
 ## Quick Utilities
 | Tool | What it does |
