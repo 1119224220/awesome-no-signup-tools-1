@@ -25,6 +25,7 @@ Everyone hates creating an account just to convert a file or remove a background
 | [tldraw](https://www.tldraw.com/) | A tiny whiteboard you can just open and draw on |
 | [Remove.bg](https://www.remove.bg/) | Remove image backgrounds in one click |
 | [Coolors](https://coolors.co/) | Generate colour palettes instantly |
+| [GetResizer](https://getresizer.com) | Resize, compress and convert images fully in-browser — no upload, no account, no watermark |
 | [Unsplash](https://unsplash.com/) | Download free high-resolution stock photos |
 | [YouTube Banner Lab](https://antoniocamerino.com/en/youtube-banner-lab) | YouTube banner maker with mobile, desktop and TV safe-area previews and local export, free with no signup or watermark |
 | [Remove Silence](https://removesilence.app) | Removes pauses from audio and video in your browser with nothing uploaded - free for recordings up to 3 minutes, no account |
