@@ -80,6 +80,7 @@ Everyone hates creating an account just to convert a file or remove a background
 | [analyser.dev](https://analyser.dev) | Check any page for speed, SEO and AI-search readiness and get scores plus the top fixes, free with no account. |
 | [Device Tool Shed Dead Pixel Test](https://devicetoolshed.com/dead-pixel-test/) | Display solid colors to check a screen for dead or stuck pixels. |
 | [Seller Tool Shed Barcode Generator](https://sellertoolshed.com/barcode-generator/) | Generate Code 128, UPC and EAN barcodes in the browser and export them as SVG or PNG. |
+| [SpokesX Short-Form Video Safe-Zone Checker](https://www.spokesx.com/tools/short-form-video-specs-checker) | Preview 9:16 TikTok, Reels and YouTube Shorts UI overlays, subtitle safe zones and caption fold truncation in the browser with no sign-up |
 | [Hyperliquid Whale Radar](https://zerobox.fastmesh.dev/app/whale-copy-radar) | Track live Hyperliquid Mainnet top-PnL whales, open perp positions and proportional mirror position sizes in the browser with no sign-up |
 | [QR Code Shed](https://qrcodeshed.com/qr-code-scanner/) | Read the contents of a QR code from a saved image or camera without an account. |
 | [List Randomizer](https://list-randomizer.org) | Shuffle lists, pick winners with alternates and make even groups in the browser, no account |
