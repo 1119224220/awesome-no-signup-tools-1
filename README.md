@@ -46,6 +46,7 @@ Everyone hates creating an account just to convert a file or remove a background
 | [Squoosh](https://squoosh.app/) | Compress images locally in your browser |
 | [TinyPNG](https://tinypng.com/) | Shrink PNG and JPG files in one drop |
 | [PDF24 Tools](https://tools.pdf24.org/) | Merge, split and convert PDFs for free |
+|[FreeWebApp PDF Signature Checker](https://freewebapp.pages.dev/pdf-signature-checker)|Verify PDF digital signatures and inspect signature details in the browser, no account|
 | [iLovePDF](https://www.ilovepdf.com/) | Merge, split, compress PDFs free |
 | [CloudConvert](https://cloudconvert.com/) | Convert 200+ file formats online |
 | [Convertio](https://convertio.co/) | Convert files without installing software |
