@@ -2,12 +2,12 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](https://github.com/amardeeplakshkar/awesome-no-signup-tools/pulls)
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/entries-60-orange.svg)]()
+[![Entries](https://img.shields.io/badge/entries-69-orange.svg)]()
 
-> No sign-up tools: 60 free online tools you can use instantly - no account, no sign-up, no credit card. Entries verified before listing, one line each.
+> No sign-up tools: 69 free online tools you can use instantly - no account, no sign-up, no credit card. Entries verified before listing, one line each.
 
 ## Why This List
-Everyone hates creating an account just to convert a file or remove a background. This list collects 60 free browser tools that work the moment you open them - no account, no sign-up, no credit card - covering photo editing, file conversion and everyday utilities. Each entry is verified to work without signing up before it is listed.
+Everyone hates creating an account just to convert a file or remove a background. This list collects 69 free browser tools that work the moment you open them - no account, no sign-up, no credit card - covering photo editing, file conversion and everyday utilities. Each entry is verified to work without signing up before it is listed.
 
 ## Contents
 - [Edit and Create](#edit-and-create)
@@ -46,7 +46,7 @@ Everyone hates creating an account just to convert a file or remove a background
 | [Squoosh](https://squoosh.app/) | Compress images locally in your browser |
 | [TinyPNG](https://tinypng.com/) | Shrink PNG and JPG files in one drop |
 | [PDF24 Tools](https://tools.pdf24.org/) | Merge, split and convert PDFs for free |
-|[FreeWebApp PDF Signature Checker](https://freewebapp.pages.dev/pdf-signature-checker)|Verify PDF digital signatures and inspect signature details in the browser, no account|
+| [FreeWebApp PDF Signature Checker](https://freewebapp.pages.dev/pdf-signature-checker) | Verify PDF digital signatures and inspect signature details in the browser, no account |
 | [iLovePDF](https://www.ilovepdf.com/) | Merge, split, compress PDFs free |
 | [CloudConvert](https://cloudconvert.com/) | Convert 200+ file formats online |
 | [Convertio](https://convertio.co/) | Convert files without installing software |
@@ -96,7 +96,7 @@ Everyone hates creating an account just to convert a file or remove a background
 | [HYROX Training Plan Generator](https://hyrox-training-plan-sepia.vercel.app/) | Free HYROX training plan generator building four, eight or twelve week plans by level and training days, with a finish time estimator. |
 | [Generator Size Calculator](https://generator-size-calculator-sigma.vercel.app/) | Free generator size calculator that totals running and starting watts for selected home appliances and recommends the generator size class you need. |
 | [Whatnot Fee Calculator](https://whatnot-fee-calculator-fawn.vercel.app/) | Free Whatnot seller fee calculator using tiered commission by category and price, plus payment processing, to show exactly what sellers keep per sale. |
-| [Health Vietnam](https://healthvietnam.com/en/tools) | Free browser-private clinical, nutrition, and lab-conversion calculators in 8 languages, no sign-up or data uploads |
+| [Health Vietnam](https://healthvietnam.com/en/tools) | Free browser-private clinical, nutrition, and lab-conversion calculators in 8 languages, no sign-up |
 
 ## Related Lists
 
