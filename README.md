@@ -28,6 +28,7 @@ Everyone hates creating an account just to convert a file or remove a background
 | [GetResizer](https://getresizer.com) | Resize, compress and convert images fully in-browser - no upload, no account, no watermark |
 | [Unsplash](https://unsplash.com/) | Download free high-resolution stock photos |
 | [YouTube Banner Lab](https://antoniocamerino.com/en/youtube-banner-lab) | YouTube banner maker with mobile, desktop and TV safe-area previews and local export, free with no signup or watermark |
+| [SpokesX Video Thumbnail & Poster Contrast Checker](https://www.spokesx.com/tools/video-thumbnail-poster-contrast-checker) | Check WCAG 2.1/2.2 thumbnail text contrast over semi-transparent scrims, preview 6 social safe-zone crops and copy zero-CLS HTML5 poster markup in the browser, no sign-up |
 | [Remove Silence](https://removesilence.app) | Removes pauses from audio and video in your browser with nothing uploaded - free for recordings up to 3 minutes, no account |
 | [Olumino](https://olumino.app/) | Browser flashcards and notes with FSRS spaced repetition - free without an account |
 | [guitarist.tools](https://guitarist.tools) | Free open-source guitar practice studio with tab editing, stem separation and amp rigs in the browser |
@@ -84,6 +85,7 @@ Everyone hates creating an account just to convert a file or remove a background
 | [How Attractive Am I](https://howattractiveami.org/) | Rates a face out of ten from facial proportions, no sign-up |
 | [analyser.dev](https://analyser.dev) | Check any page for speed, SEO and AI-search readiness and get scores plus the top fixes, free with no account. |
 | [Device Tool Shed Dead Pixel Test](https://devicetoolshed.com/dead-pixel-test/) | Display solid colors to check a screen for dead or stuck pixels. |
+| [ExoChat NPS Calculator](https://exo-chat.com/nps-calculator/) | Get a Net Promoter Score with a margin of error from pasted 0-10 scores or counts and compare two surveys in the browser, no sign-up |
 | [Seller Tool Shed Barcode Generator](https://sellertoolshed.com/barcode-generator/) | Generate Code 128, UPC and EAN barcodes in the browser and export them as SVG or PNG. |
 | [SpokesX Short-Form Video Safe-Zone Checker](https://www.spokesx.com/tools/short-form-video-specs-checker) | Preview 9:16 TikTok, Reels and YouTube Shorts UI overlays, subtitle safe zones and caption fold truncation in the browser with no sign-up |
 | [Hyperliquid Whale Radar](https://zerobox.fastmesh.dev/app/whale-copy-radar) | Track live Hyperliquid Mainnet top-PnL whales, open perp positions and proportional mirror position sizes in the browser with no sign-up |
@@ -112,6 +114,7 @@ Everyone hates creating an account just to convert a file or remove a background
 | [SpokesX Video Embed & Lite Facade Generator](https://www.spokesx.com/tools/video-embed-facade-cwv-generator) | Generate zero-CLS HTML5 video and click-to-play Lite facade embeds (HTML, React, Next.js, Vue) with Core Web Vitals payload and WCAG 2.2 focus checks in the browser, no sign-up |
 | [Bidbacker Voltage Drop Calculator](https://bidbacker.com/voltage-drop-calculator) | Free voltage drop calculator with NEC Table 8 resistance for copper or aluminum, single or three phase, with the 3% and 5% check and the smallest wire size, no sign-up |
 | [Bidbacker Conduit Fill Calculator](https://bidbacker.com/conduit-fill-calculator) | Free conduit fill calculator for mixed wire sizes in EMT, rigid, IMC, PVC and flex using NEC Chapter 9 tables, shows the smallest conduit size, no sign-up |
+| [Japanese Tea Label Decoder](https://www.prefecturestea.com/japanese-tea-label-decoder) | Decode 88 Japanese tea tin and packaging kanji terms, origin seals, and Reiwa dates in the browser with no sign-up |
 
 ## Related Lists
 
