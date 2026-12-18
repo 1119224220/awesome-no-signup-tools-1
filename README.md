@@ -2,12 +2,12 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](https://github.com/amardeeplakshkar/awesome-no-signup-tools/pulls)
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/entries-88-orange.svg)]()
+[![Entries](https://img.shields.io/badge/entries-90-orange.svg)]()
 
-> No sign-up tools: 88 free online tools you can use instantly - no account, no sign-up, no credit card. Entries verified before listing, one line each.
+> No sign-up tools: 90 free online tools you can use instantly - no account, no sign-up, no credit card. Entries verified before listing, one line each.
 
 ## Why This List
-Everyone hates creating an account just to convert a file or remove a background. This list collects 88 free browser tools that work the moment you open them - no account, no sign-up, no credit card - covering photo editing, file conversion and everyday utilities. Each entry is verified to work without signing up before it is listed.
+Everyone hates creating an account just to convert a file or remove a background. This list collects 90 free browser tools that work the moment you open them - no account, no sign-up, no credit card - covering photo editing, file conversion and everyday utilities. Each entry is verified to work without signing up before it is listed.
 
 ## Contents
 - [Edit and Create](#edit-and-create)
@@ -116,6 +116,8 @@ Everyone hates creating an account just to convert a file or remove a background
 | [Bidbacker Voltage Drop Calculator](https://bidbacker.com/voltage-drop-calculator) | Free voltage drop calculator with NEC Table 8 resistance for copper or aluminum, single or three phase, with the 3% and 5% check and the smallest wire size, no sign-up |
 | [Bidbacker Conduit Fill Calculator](https://bidbacker.com/conduit-fill-calculator) | Free conduit fill calculator for mixed wire sizes in EMT, rigid, IMC, PVC and flex using NEC Chapter 9 tables, shows the smallest conduit size, no sign-up |
 | [Japanese Tea Label Decoder](https://www.prefecturestea.com/japanese-tea-label-decoder) | Decode 88 Japanese tea tin and packaging kanji terms, origin seals, and Reiwa dates in the browser with no sign-up |
+| [Zubaer Tools](https://tools.zubaer.com/) | 114 free browser tools for images, PDFs, maths and website checks, no sign-up, no ads, files stay on your device |
+| [Toolio](https://toolio.pongvn.com/) | 190+ free browser tools for PDFs, images, video and audio, no sign-up, no watermark, most run on your device |
 
 ## Related Lists
 
