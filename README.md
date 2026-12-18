@@ -110,6 +110,8 @@ Everyone hates creating an account just to convert a file or remove a background
 | [RechnungCheck](https://checkxrechnung.com/) | Validate German XRechnung and ZUGFeRD e-invoices with the official KoSIT rules, free with no sign-up |
 | [SepaCheck](https://checksepa.com/) | Validate SEPA pain.001/pain.008 payment files and camt.053/054 statements, free with no sign-up |
 | [SpokesX Video Embed & Lite Facade Generator](https://www.spokesx.com/tools/video-embed-facade-cwv-generator) | Generate zero-CLS HTML5 video and click-to-play Lite facade embeds (HTML, React, Next.js, Vue) with Core Web Vitals payload and WCAG 2.2 focus checks in the browser, no sign-up |
+| [Bidbacker Voltage Drop Calculator](https://bidbacker.com/voltage-drop-calculator?utm_source=awesomenosignup&utm_medium=directory&utm_campaign=bidbacker) | Free voltage drop calculator with NEC Table 8 resistance for copper or aluminum, single or three phase, with the 3% and 5% check and the smallest wire size, no sign-up |
+| [Bidbacker Conduit Fill Calculator](https://bidbacker.com/conduit-fill-calculator?utm_source=awesomenosignup&utm_medium=directory&utm_campaign=bidbacker) | Free conduit fill calculator for mixed wire sizes in EMT, rigid, IMC, PVC and flex using NEC Chapter 9 tables, shows the smallest conduit size, no sign-up |
 
 ## Related Lists
 
