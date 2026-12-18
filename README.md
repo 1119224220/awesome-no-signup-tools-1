@@ -57,6 +57,7 @@ Everyone hates creating an account just to convert a file or remove a background
 | [TinyWow](https://tinywow.com/) | Free PDF, image, video tools |
 | [CiteFolio](https://cite.alloymemo.com/tools/bibtex-to-obsidian) | Convert BibTeX records into Obsidian literature notes in the browser with no sign-up |
 | [Photo Tool Shed WebP to PNG](https://phototoolshed.com/webp-to-png/) | Convert WebP images to PNG in the browser without uploading them. |
+| [SpokesX SRT & WebVTT Caption Checker](https://www.spokesx.com/tools/short-form-video-caption-pacing-checker) | Validate and convert SRT/WebVTT subtitle timing, CPS/CPL readability and 9:16 caption safe zones locally in the browser with no sign-up |
 | [FolioCraft](https://foliocraftpdf.com/) | Free PDF and image tools that run locally in the browser, no uploads, sign-up or watermark |
 | [Free Unit Converter](https://free-unit-converter.web-free.site/) | Convert length, mass, temperature, volume and more across 17 categories and 200+ units in the browser, no sign-up |
 
@@ -105,6 +106,9 @@ Everyone hates creating an account just to convert a file or remove a background
 | [Mondzeichen-Rechner](https://sternzeichenrechner.de/mondzeichen-berechnen) | Find the zodiac sign of the Moon for a date of birth, birth time optional, in German, no account |
 | [MaxGrowth AI Crawler Checker](https://maxgrowth.ai/en/research/ai-crawler-checker.html) | Free browser tool to audit live robots.txt and /llms.txt access rules across 22 AI search and training crawlers (OAI-SearchBot, GPTBot, ClaudeBot, PerplexityBot), no sign-up required |
 | [NOVIP](https://novip.site/) | 102 free browser tools for students (PDF merge, ID-photo compression, grade calculators), Chinese UI, no sign-up, files processed locally |
+| [FDA Label Maker](https://fdalabelmaker.com/) | Draft a US FDA-format Nutrition Facts label from nutrient values or a recipe and download it as PNG or PDF, free with no sign-up |
+| [RechnungCheck](https://checkxrechnung.com/) | Validate German XRechnung and ZUGFeRD e-invoices with the official KoSIT rules, free with no sign-up |
+| [SepaCheck](https://checksepa.com/) | Validate SEPA pain.001/pain.008 payment files and camt.053/054 statements, free with no sign-up |
 
 ## Related Lists
 
