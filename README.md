@@ -28,6 +28,7 @@ Everyone hates creating an account just to convert a file or remove a background
 | [GetResizer](https://getresizer.com) | Resize, compress and convert images fully in-browser - no upload, no account, no watermark |
 | [Unsplash](https://unsplash.com/) | Download free high-resolution stock photos |
 | [YouTube Banner Lab](https://antoniocamerino.com/en/youtube-banner-lab) | YouTube banner maker with mobile, desktop and TV safe-area previews and local export, free with no signup or watermark |
+| [SpokesX Video Thumbnail & Poster Contrast Checker](https://www.spokesx.com/tools/video-thumbnail-poster-contrast-checker) | Check WCAG 2.1/2.2 thumbnail text contrast over semi-transparent scrims, preview 6 social safe-zone crops and copy zero-CLS HTML5 poster markup in the browser, no sign-up |
 | [Remove Silence](https://removesilence.app) | Removes pauses from audio and video in your browser with nothing uploaded - free for recordings up to 3 minutes, no account |
 | [Olumino](https://olumino.app/) | Browser flashcards and notes with FSRS spaced repetition - free without an account |
 | [guitarist.tools](https://guitarist.tools) | Free open-source guitar practice studio with tab editing, stem separation and amp rigs in the browser |
