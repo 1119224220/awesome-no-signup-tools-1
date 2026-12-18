@@ -112,6 +112,7 @@ Everyone hates creating an account just to convert a file or remove a background
 | [RechnungCheck](https://checkxrechnung.com/) | Validate German XRechnung and ZUGFeRD e-invoices with the official KoSIT rules, free with no sign-up |
 | [SepaCheck](https://checksepa.com/) | Validate SEPA pain.001/pain.008 payment files and camt.053/054 statements, free with no sign-up |
 | [SpokesX Video Embed & Lite Facade Generator](https://www.spokesx.com/tools/video-embed-facade-cwv-generator) | Generate zero-CLS HTML5 video and click-to-play Lite facade embeds (HTML, React, Next.js, Vue) with Core Web Vitals payload and WCAG 2.2 focus checks in the browser, no sign-up |
+| [Japanese Tea Label Decoder](https://www.prefecturestea.com/japanese-tea-label-decoder) | Decode 88 Japanese tea tin and packaging kanji terms, origin seals, and Reiwa dates in the browser with no sign-up |
 
 ## Related Lists
 
