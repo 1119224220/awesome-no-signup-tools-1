@@ -119,6 +119,7 @@ Everyone hates creating an account just to convert a file or remove a background
 | [Zubaer Tools](https://tools.zubaer.com/) | 114 free browser tools for images, PDFs, maths and website checks, no sign-up, no ads, files stay on your device |
 | [Toolio](https://toolio.pongvn.com/) | 190+ free browser tools for PDFs, images, video and audio, no sign-up, no watermark, most run on your device |
 | [SeatingChartPlan Table Capacity Calculator](https://seatingchartplan.com/free-tools/table-capacity-calculator) | Calculate round and rectangular banquet table counts, floor-space requirements, and ADA aisle clearances for weddings and events in the browser, free with no sign-up |
+| [ToolsDock](https://toolsdock.online/) | 60+ free calculators and converters in six languages, no sign-up |
 
 ## Related Lists
 
