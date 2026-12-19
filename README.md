@@ -124,6 +124,7 @@ Everyone hates creating an account just to convert a file or remove a background
 | [ToolsDock](https://toolsdock.online/) | 60+ free calculators and converters in six languages, no sign-up |
 | [Click Tool Suite](https://clicktoolsuite.com) | 45 free SEO, PDF, image and calculator tools that run in the browser, no sign-up |
 | [Fixoraa](https://fixoraa.tech) | 2,200+ free browser tools for PDF, image, video, calculators and more, no sign-up |
+| [PuzzleBindery Crossword Maker](https://puzzlebindery.com/crossword-maker) | Makes a printable crossword from your own words and clues, with an answer page and PDF, PNG or JPG download, no sign-up |
 
 ## Related Lists
 
