@@ -2,12 +2,12 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](https://github.com/amardeeplakshkar/awesome-no-signup-tools/pulls)
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/entries-93-orange.svg)]()
+[![Entries](https://img.shields.io/badge/entries-96-orange.svg)]()
 
-> No sign-up tools: 93 free online tools you can use instantly - no account, no sign-up, no credit card. Entries verified before listing, one line each.
+> No sign-up tools: 96 free online tools you can use instantly - no account, no sign-up, no credit card. Entries verified before listing, one line each.
 
 ## Why This List
-Everyone hates creating an account just to convert a file or remove a background. This list collects 93 free browser tools that work the moment you open them - no account, no sign-up, no credit card - covering photo editing, file conversion and everyday utilities. Each entry is verified to work without signing up before it is listed.
+Everyone hates creating an account just to convert a file or remove a background. This list collects 96 free browser tools that work the moment you open them - no account, no sign-up, no credit card - covering photo editing, file conversion and everyday utilities. Each entry is verified to work without signing up before it is listed.
 
 ## Contents
 - [Edit and Create](#edit-and-create)
@@ -61,6 +61,7 @@ Everyone hates creating an account just to convert a file or remove a background
 | [SpokesX SRT & WebVTT Caption Checker](https://www.spokesx.com/tools/short-form-video-caption-pacing-checker) | Validate and convert SRT/WebVTT subtitle timing, CPS/CPL readability and 9:16 caption safe zones locally in the browser with no sign-up |
 | [FolioCraft](https://foliocraftpdf.com/) | Free PDF and image tools that run locally in the browser, no uploads, sign-up or watermark |
 | [Free Unit Converter](https://free-unit-converter.web-free.site/) | Convert length, mass, temperature, volume and more across 17 categories and 200+ units in the browser, no sign-up |
+| [CubeUX](https://cubeux.com/) | Free local-first workspace to convert files, compress images and remove photo metadata in the browser, no sign-up |
 
 ## Quick Utilities
 | Tool | What it does |
@@ -121,6 +122,8 @@ Everyone hates creating an account just to convert a file or remove a background
 | [SeatingChartPlan Table Capacity Calculator](https://seatingchartplan.com/free-tools/table-capacity-calculator) | Calculate round and rectangular banquet table counts, floor-space requirements, and ADA aisle clearances for weddings and events in the browser, free with no sign-up |
 | [TryToolz](https://trytoolz.com/) | 256 free online tools for SEO, PDF, image, text and calculators, no sign-up required |
 | [ToolsDock](https://toolsdock.online/) | 60+ free calculators and converters in six languages, no sign-up |
+| [Click Tool Suite](https://clicktoolsuite.com) | 45 free SEO, PDF, image and calculator tools that run in the browser, no sign-up |
+| [Fixoraa](https://fixoraa.tech) | 2,200+ free browser tools for PDF, image, video, calculators and more, no sign-up |
 
 ## Related Lists
 
