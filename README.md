@@ -2,12 +2,12 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](https://github.com/amardeeplakshkar/awesome-no-signup-tools/pulls)
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/entries-60-orange.svg)]()
+[![Entries](https://img.shields.io/badge/entries-96-orange.svg)]()
 
-> No sign-up tools: 60 free online tools you can use instantly - no account, no sign-up, no credit card. Entries verified before listing, one line each.
+> No sign-up tools: 96 free online tools you can use instantly - no account, no sign-up, no credit card. Entries verified before listing, one line each.
 
 ## Why This List
-Everyone hates creating an account just to convert a file or remove a background. This list collects 60 free browser tools that work the moment you open them - no account, no sign-up, no credit card - covering photo editing, file conversion and everyday utilities. Each entry is verified to work without signing up before it is listed.
+Everyone hates creating an account just to convert a file or remove a background. This list collects 96 free browser tools that work the moment you open them - no account, no sign-up, no credit card - covering photo editing, file conversion and everyday utilities. Each entry is verified to work without signing up before it is listed.
 
 ## Contents
 - [Edit and Create](#edit-and-create)
@@ -25,8 +25,10 @@ Everyone hates creating an account just to convert a file or remove a background
 | [tldraw](https://www.tldraw.com/) | A tiny whiteboard you can just open and draw on |
 | [Remove.bg](https://www.remove.bg/) | Remove image backgrounds in one click |
 | [Coolors](https://coolors.co/) | Generate colour palettes instantly |
+| [GetResizer](https://getresizer.com) | Resize, compress and convert images fully in-browser - no upload, no account, no watermark |
 | [Unsplash](https://unsplash.com/) | Download free high-resolution stock photos |
 | [YouTube Banner Lab](https://antoniocamerino.com/en/youtube-banner-lab) | YouTube banner maker with mobile, desktop and TV safe-area previews and local export, free with no signup or watermark |
+| [SpokesX Video Thumbnail & Poster Contrast Checker](https://www.spokesx.com/tools/video-thumbnail-poster-contrast-checker) | Check WCAG 2.1/2.2 thumbnail text contrast over semi-transparent scrims, preview 6 social safe-zone crops and copy zero-CLS HTML5 poster markup in the browser, no sign-up |
 | [Remove Silence](https://removesilence.app) | Removes pauses from audio and video in your browser with nothing uploaded - free for recordings up to 3 minutes, no account |
 | [Olumino](https://olumino.app/) | Browser flashcards and notes with FSRS spaced repetition - free without an account |
 | [guitarist.tools](https://guitarist.tools) | Free open-source guitar practice studio with tab editing, stem separation and amp rigs in the browser |
@@ -39,6 +41,9 @@ Everyone hates creating an account just to convert a file or remove a background
 | [Free Audio Editor](https://freeaudioeditor.online) | Trim, cut, merge and convert audio in the browser with nothing uploaded, no signup |
 | [Normal Map Generator](https://normal-map-generator.org) | Turn a height map, photo or pixel-art sprite into OpenGL or DirectX normal maps in the browser, free with no account |
 | [HotTakeChart](https://hottakechart.com) | Turn any topic into a 2x2 quadrant chart and export it as a HD PNG or animated short video, free with no sign-up | |
+| [ToHD](https://tohd.video/) | Free AI video upscaler that runs in your browser with no upload, no sign-up and no watermark |
+| [aiclip](https://clippingaifree.com/) | Clip long videos into 9:16 shorts in your browser with audio-peak detection, zero uploads, no watermark, and desktop FFmpeg export commands - free, no account |
+| [OnionSketch](https://onionsketch.com/) | Free 2D hand-drawn animation maker in the browser with onion skin and GIF or MP4 export, no account needed |
 
 ## Convert and Fix
 | Tool | What it does |
@@ -46,6 +51,7 @@ Everyone hates creating an account just to convert a file or remove a background
 | [Squoosh](https://squoosh.app/) | Compress images locally in your browser |
 | [TinyPNG](https://tinypng.com/) | Shrink PNG and JPG files in one drop |
 | [PDF24 Tools](https://tools.pdf24.org/) | Merge, split and convert PDFs for free |
+| [FreeWebApp PDF Signature Checker](https://freewebapp.pages.dev/pdf-signature-checker) | Verify PDF digital signatures and inspect signature details in the browser, no account |
 | [iLovePDF](https://www.ilovepdf.com/) | Merge, split, compress PDFs free |
 | [CloudConvert](https://cloudconvert.com/) | Convert 200+ file formats online |
 | [Convertio](https://convertio.co/) | Convert files without installing software |
@@ -53,7 +59,10 @@ Everyone hates creating an account just to convert a file or remove a background
 | [TinyWow](https://tinywow.com/) | Free PDF, image, video tools |
 | [CiteFolio](https://cite.alloymemo.com/tools/bibtex-to-obsidian) | Convert BibTeX records into Obsidian literature notes in the browser with no sign-up |
 | [Photo Tool Shed WebP to PNG](https://phototoolshed.com/webp-to-png/) | Convert WebP images to PNG in the browser without uploading them. |
+| [SpokesX SRT & WebVTT Caption Checker](https://www.spokesx.com/tools/short-form-video-caption-pacing-checker) | Validate and convert SRT/WebVTT subtitle timing, CPS/CPL readability and 9:16 caption safe zones locally in the browser with no sign-up |
 | [FolioCraft](https://foliocraftpdf.com/) | Free PDF and image tools that run locally in the browser, no uploads, sign-up or watermark |
+| [Free Unit Converter](https://free-unit-converter.web-free.site/) | Convert length, mass, temperature, volume and more across 17 categories and 200+ units in the browser, no sign-up |
+| [CubeUX](https://cubeux.com/) | Free local-first workspace to convert files, compress images and remove photo metadata in the browser, no sign-up |
 
 ## Quick Utilities
 | Tool | What it does |
@@ -66,6 +75,7 @@ Everyone hates creating an account just to convert a file or remove a background
 | [TinyURL](https://tinyurl.com/) | Shorten long links instantly |
 | [Speedtest](https://www.speedtest.net/) | Test internet speed instantly |
 | [MicroTools](https://tools.splitlight.ai) | 18+ free developer utilities that run in the browser, no sign-up |
+| [BestJSON](https://bestjson.com/) | Format, validate and preview syntax repairs for JSON locally in the browser, free with no sign-up |
 | [Hookdeck Inspect](https://inspect.hookdeck.com) | Free webhook test URLs with no account |
 | [StagePeek](https://stagepeek.live/) | Preview 2D & 3D concert seat views across 201 venues, no sign-up |
 | [CodaOne](https://codaone.ai/) | Detect AI-generated text instantly, no account needed 
@@ -77,7 +87,9 @@ Everyone hates creating an account just to convert a file or remove a background
 | [How Attractive Am I](https://howattractiveami.org/) | Rates a face out of ten from facial proportions, no sign-up |
 | [analyser.dev](https://analyser.dev) | Check any page for speed, SEO and AI-search readiness and get scores plus the top fixes, free with no account. |
 | [Device Tool Shed Dead Pixel Test](https://devicetoolshed.com/dead-pixel-test/) | Display solid colors to check a screen for dead or stuck pixels. |
+| [ExoChat NPS Calculator](https://exo-chat.com/nps-calculator/) | Get a Net Promoter Score with a margin of error from pasted 0-10 scores or counts and compare two surveys in the browser, no sign-up |
 | [Seller Tool Shed Barcode Generator](https://sellertoolshed.com/barcode-generator/) | Generate Code 128, UPC and EAN barcodes in the browser and export them as SVG or PNG. |
+| [SpokesX Short-Form Video Safe-Zone Checker](https://www.spokesx.com/tools/short-form-video-specs-checker) | Preview 9:16 TikTok, Reels and YouTube Shorts UI overlays, subtitle safe zones and caption fold truncation in the browser with no sign-up |
 | [Hyperliquid Whale Radar](https://zerobox.fastmesh.dev/app/whale-copy-radar) | Track live Hyperliquid Mainnet top-PnL whales, open perp positions and proportional mirror position sizes in the browser with no sign-up |
 | [QR Code Shed](https://qrcodeshed.com/qr-code-scanner/) | Read the contents of a QR code from a saved image or camera without an account. |
 | [List Randomizer](https://list-randomizer.org) | Shuffle lists, pick winners with alternates and make even groups in the browser, no account |
@@ -89,6 +101,31 @@ Everyone hates creating an account just to convert a file or remove a background
 | [Temporary Mail](https://mail.4w.ink/) | Free disposable email inbox with random or custom addresses, multiple domains and automatic expiry, no sign-up |
 | [AllOnDevice](https://allondevice.app/) | 512 free browser tools for PDFs, images, text and data that run entirely on your device - no sign-up, no uploads, no watermarks | |
 | [eBay Fee Calculator](https://ebay-fee-calculator-xi.vercel.app/) | Free eBay fee calculator: final value fee by category on item plus shipping, profit after cost, with Shopify, Poshmark and Mercari calculators included. No sign-up. |
+| [TossFox](https://tossfox.com/) | Scan a QR code to send files, folders or text between two open browsers without an account |
+| [EU EPR Cost Calculator](https://eu-epr-cost-calculator-azure.vercel.app/) | Compare EU packaging EPR registration and eco-fee costs by country, no sign-up |
+| [US Soccer Coaching License Pathway](https://soccer-coaching-license-two.vercel.app/) | Free guide to US soccer coaching licenses from Grassroots to Pro, with requirements, course lengths, real fees and a pathway finder tool. |
+| [HYROX Training Plan Generator](https://hyrox-training-plan-sepia.vercel.app/) | Free HYROX training plan generator building four, eight or twelve week plans by level and training days, with a finish time estimator. |
+| [Generator Size Calculator](https://generator-size-calculator-sigma.vercel.app/) | Free generator size calculator that totals running and starting watts for selected home appliances and recommends the generator size class you need. |
+| [Whatnot Fee Calculator](https://whatnot-fee-calculator-fawn.vercel.app/) | Free Whatnot seller fee calculator using tiered commission by category and price, plus payment processing, to show exactly what sellers keep per sale. |
+| [Health Vietnam](https://healthvietnam.com/en/tools) | Free browser-private clinical, nutrition, and lab-conversion calculators in 8 languages, no sign-up |
+| [Mondzeichen-Rechner](https://sternzeichenrechner.de/mondzeichen-berechnen) | Find the zodiac sign of the Moon for a date of birth, birth time optional, in German, no account |
+| [MaxGrowth AI Crawler Checker](https://maxgrowth.ai/en/research/ai-crawler-checker.html) | Free browser tool to audit live robots.txt and /llms.txt access rules across 22 AI search and training crawlers (OAI-SearchBot, GPTBot, ClaudeBot, PerplexityBot), no sign-up required |
+| [NOVIP](https://novip.site/) | 102 free browser tools for students (PDF merge, ID-photo compression, grade calculators), Chinese UI, no sign-up, files processed locally |
+| [FDA Label Maker](https://fdalabelmaker.com/) | Draft a US FDA-format Nutrition Facts label from nutrient values or a recipe and download it as PNG or PDF, free with no sign-up |
+| [RechnungCheck](https://checkxrechnung.com/) | Validate German XRechnung and ZUGFeRD e-invoices with the official KoSIT rules, free with no sign-up |
+| [SepaCheck](https://checksepa.com/) | Validate SEPA pain.001/pain.008 payment files and camt.053/054 statements, free with no sign-up |
+| [SpokesX Video Embed & Lite Facade Generator](https://www.spokesx.com/tools/video-embed-facade-cwv-generator) | Generate zero-CLS HTML5 video and click-to-play Lite facade embeds (HTML, React, Next.js, Vue) with Core Web Vitals payload and WCAG 2.2 focus checks in the browser, no sign-up |
+| [Qiayan Tools](https://tools.qiayanai.com/) | Search a free toolbox for tasks such as checking subtitle timing, converting CSV to JSON and merging PDFs, with no sign-up |
+| [Bidbacker Voltage Drop Calculator](https://bidbacker.com/voltage-drop-calculator) | Free voltage drop calculator with NEC Table 8 resistance for copper or aluminum, single or three phase, with the 3% and 5% check and the smallest wire size, no sign-up |
+| [Bidbacker Conduit Fill Calculator](https://bidbacker.com/conduit-fill-calculator) | Free conduit fill calculator for mixed wire sizes in EMT, rigid, IMC, PVC and flex using NEC Chapter 9 tables, shows the smallest conduit size, no sign-up |
+| [Japanese Tea Label Decoder](https://www.prefecturestea.com/japanese-tea-label-decoder) | Decode 88 Japanese tea tin and packaging kanji terms, origin seals, and Reiwa dates in the browser with no sign-up |
+| [Zubaer Tools](https://tools.zubaer.com/) | 114 free browser tools for images, PDFs, maths and website checks, no sign-up, no ads, files stay on your device |
+| [Toolio](https://toolio.pongvn.com/) | 190+ free browser tools for PDFs, images, video and audio, no sign-up, no watermark, most run on your device |
+| [SeatingChartPlan Table Capacity Calculator](https://seatingchartplan.com/free-tools/table-capacity-calculator) | Calculate round and rectangular banquet table counts, floor-space requirements, and ADA aisle clearances for weddings and events in the browser, free with no sign-up |
+| [TryToolz](https://trytoolz.com/) | 256 free online tools for SEO, PDF, image, text and calculators, no sign-up required |
+| [ToolsDock](https://toolsdock.online/) | 60+ free calculators and converters in six languages, no sign-up |
+| [Click Tool Suite](https://clicktoolsuite.com) | 45 free SEO, PDF, image and calculator tools that run in the browser, no sign-up |
+| [Fixoraa](https://fixoraa.tech) | 2,200+ free browser tools for PDF, image, video, calculators and more, no sign-up |
 
 ## Related Lists
 
