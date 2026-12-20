@@ -2,12 +2,12 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](https://github.com/amardeeplakshkar/awesome-no-signup-tools/pulls)
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/entries-96-orange.svg)]()
+[![Entries](https://img.shields.io/badge/entries-100-orange.svg)]()
 
-> No sign-up tools: 96 free online tools you can use instantly - no account, no sign-up, no credit card. Entries verified before listing, one line each.
+> No sign-up tools: 100 free online tools you can use instantly - no account, no sign-up, no credit card. Entries verified before listing, one line each.
 
 ## Why This List
-Everyone hates creating an account just to convert a file or remove a background. This list collects 96 free browser tools that work the moment you open them - no account, no sign-up, no credit card - covering photo editing, file conversion and everyday utilities. Each entry is verified to work without signing up before it is listed.
+Everyone hates creating an account just to convert a file or remove a background. This list collects 100 free browser tools that work the moment you open them - no account, no sign-up, no credit card - covering photo editing, file conversion and everyday utilities. Each entry is verified to work without signing up before it is listed.
 
 ## Contents
 - [Edit and Create](#edit-and-create)
@@ -127,6 +127,10 @@ Everyone hates creating an account just to convert a file or remove a background
 | [ToolsDock](https://toolsdock.online/) | 60+ free calculators and converters in six languages, no sign-up |
 | [Click Tool Suite](https://clicktoolsuite.com) | 45 free SEO, PDF, image and calculator tools that run in the browser, no sign-up |
 | [Fixoraa](https://fixoraa.tech) | 2,200+ free browser tools for PDF, image, video, calculators and more, no sign-up |
+| [PixApply Water Eject](https://pixapply.com/uygulama/water-eject) | Eject water from your phone speaker in the browser, no account |
+| [PixApply Sleep Sounds](https://pixapply.com/uygulama/sleep-sounds) | Calming sleep sounds and noise generator that plays in the browser, no sign-up |
+| [PixApply Schumann Resonance](https://pixapply.com/uygulama/schumann) | Play the 7.83 Hz Schumann resonance tone and compare frequencies, no account |
+| [PixApply Mosquito Repellent](https://pixapply.com/uygulama/mosquito-repellent) | Ultrasonic mosquito repellent that runs in the browser, no sign-up |
 | [PuzzleBindery Crossword Maker](https://puzzlebindery.com/crossword-maker) | Makes a printable crossword from your own words and clues, with an answer page and PDF, PNG or JPG download, no sign-up |
 
 ## Related Lists
