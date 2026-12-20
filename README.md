@@ -115,6 +115,7 @@ Everyone hates creating an account just to convert a file or remove a background
 | [FDA Label Maker](https://fdalabelmaker.com/) | Draft a US FDA-format Nutrition Facts label from nutrient values or a recipe and download it as PNG or PDF, free with no sign-up |
 | [RechnungCheck](https://checkxrechnung.com/) | Validate German XRechnung and ZUGFeRD e-invoices with the official KoSIT rules, free with no sign-up |
 | [SepaCheck](https://checksepa.com/) | Validate SEPA pain.001/pain.008 payment files and camt.053/054 statements, free with no sign-up |
+| [XRechnung Viewer](https://xrechnung-pro.de/xrechnung-anzeigen) | Open a German XRechnung or ZUGFeRD e-invoice as a readable invoice and save it as PDF, the file is read in the browser and not uploaded, no account |
 | [SpokesX Video Embed & Lite Facade Generator](https://www.spokesx.com/tools/video-embed-facade-cwv-generator) | Generate zero-CLS HTML5 video and click-to-play Lite facade embeds (HTML, React, Next.js, Vue) with Core Web Vitals payload and WCAG 2.2 focus checks in the browser, no sign-up |
 | [Qiayan Tools](https://tools.qiayanai.com/) | Search a free toolbox for tasks such as checking subtitle timing, converting CSV to JSON and merging PDFs, with no sign-up |
 | [Bidbacker Voltage Drop Calculator](https://bidbacker.com/voltage-drop-calculator) | Free voltage drop calculator with NEC Table 8 resistance for copper or aluminum, single or three phase, with the 3% and 5% check and the smallest wire size, no sign-up |
