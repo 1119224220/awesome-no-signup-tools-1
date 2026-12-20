@@ -42,6 +42,7 @@ Everyone hates creating an account just to convert a file or remove a background
 | [Normal Map Generator](https://normal-map-generator.org) | Turn a height map, photo or pixel-art sprite into OpenGL or DirectX normal maps in the browser, free with no account |
 | [HotTakeChart](https://hottakechart.com) | Turn any topic into a 2x2 quadrant chart and export it as a HD PNG or animated short video, free with no sign-up | |
 | [ToHD](https://tohd.video/) | Free AI video upscaler that runs in your browser with no upload, no sign-up and no watermark |
+| [aiclip](https://clippingaifree.com/) | Clip long videos into 9:16 shorts in your browser with audio-peak detection, zero uploads, no watermark, and desktop FFmpeg export commands - free, no account |
 | [OnionSketch](https://onionsketch.com/) | Free 2D hand-drawn animation maker in the browser with onion skin and GIF or MP4 export, no account needed |
 
 ## Convert and Fix
