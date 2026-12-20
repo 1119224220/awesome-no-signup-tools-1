@@ -42,6 +42,7 @@ Everyone hates creating an account just to convert a file or remove a background
 | [Normal Map Generator](https://normal-map-generator.org) | Turn a height map, photo or pixel-art sprite into OpenGL or DirectX normal maps in the browser, free with no account |
 | [HotTakeChart](https://hottakechart.com) | Turn any topic into a 2x2 quadrant chart and export it as a HD PNG or animated short video, free with no sign-up | |
 | [ToHD](https://tohd.video/) | Free AI video upscaler that runs in your browser with no upload, no sign-up and no watermark |
+| [aiclip](https://clippingaifree.com/) | Clip long videos into 9:16 shorts in your browser with audio-peak detection, zero uploads, no watermark, and desktop FFmpeg export commands - free, no account |
 | [OnionSketch](https://onionsketch.com/) | Free 2D hand-drawn animation maker in the browser with onion skin and GIF or MP4 export, no account needed |
 
 ## Convert and Fix
@@ -90,6 +91,7 @@ Everyone hates creating an account just to convert a file or remove a background
 | [Seller Tool Shed Barcode Generator](https://sellertoolshed.com/barcode-generator/) | Generate Code 128, UPC and EAN barcodes in the browser and export them as SVG or PNG. |
 | [SpokesX Short-Form Video Safe-Zone Checker](https://www.spokesx.com/tools/short-form-video-specs-checker) | Preview 9:16 TikTok, Reels and YouTube Shorts UI overlays, subtitle safe zones and caption fold truncation in the browser with no sign-up |
 | [Hyperliquid Whale Radar](https://zerobox.fastmesh.dev/app/whale-copy-radar) | Track live Hyperliquid Mainnet top-PnL whales, open perp positions and proportional mirror position sizes in the browser with no sign-up |
+| [Bitpont BTC perpetual market data](https://www.bitpont.com/perps/hyperliquid/btc/) | Check hourly funding and open interest for the Hyperliquid BTC/USD perpetual without connecting a wallet |
 | [QR Code Shed](https://qrcodeshed.com/qr-code-scanner/) | Read the contents of a QR code from a saved image or camera without an account. |
 | [List Randomizer](https://list-randomizer.org) | Shuffle lists, pick winners with alternates and make even groups in the browser, no account |
 | [AutoCat Dev Tools](https://autocatsol.com/dev/) | 32 developer utilities that run in the tab - JSON format, JWT decode, cron next runs, PDF merge, diff, regex - nothing uploaded, no account |
@@ -99,6 +101,7 @@ Everyone hates creating an account just to convert a file or remove a background
 | [Pocket Tools](https://pockettools.in) | 64 free browser tools for PDFs, photos, invoices and developer tasks that run on your device and work offline - no account, no uploads |
 | [Temporary Mail](https://mail.4w.ink/) | Free disposable email inbox with random or custom addresses, multiple domains and automatic expiry, no sign-up |
 | [AllOnDevice](https://allondevice.app/) | 512 free browser tools for PDFs, images, text and data that run entirely on your device - no sign-up, no uploads, no watermarks | |
+| [eBay Fee Calculator](https://ebay-fee-calculator-xi.vercel.app/) | Free eBay fee calculator: final value fee by category on item plus shipping, profit after cost, with Shopify, Poshmark and Mercari calculators included. No sign-up. |
 | [TossFox](https://tossfox.com/) | Scan a QR code to send files, folders or text between two open browsers without an account |
 | [EU EPR Cost Calculator](https://eu-epr-cost-calculator-azure.vercel.app/) | Compare EU packaging EPR registration and eco-fee costs by country, no sign-up |
 | [US Soccer Coaching License Pathway](https://soccer-coaching-license-two.vercel.app/) | Free guide to US soccer coaching licenses from Grassroots to Pro, with requirements, course lengths, real fees and a pathway finder tool. |
@@ -128,6 +131,7 @@ Everyone hates creating an account just to convert a file or remove a background
 | [PixApply Sleep Sounds](https://pixapply.com/uygulama/sleep-sounds) | Calming sleep sounds and noise generator that plays in the browser, no sign-up |
 | [PixApply Schumann Resonance](https://pixapply.com/uygulama/schumann) | Play the 7.83 Hz Schumann resonance tone and compare frequencies, no account |
 | [PixApply Mosquito Repellent](https://pixapply.com/uygulama/mosquito-repellent) | Ultrasonic mosquito repellent that runs in the browser, no sign-up |
+| [PuzzleBindery Crossword Maker](https://puzzlebindery.com/crossword-maker) | Makes a printable crossword from your own words and clues, with an answer page and PDF, PNG or JPG download, no sign-up |
 
 ## Related Lists
 
