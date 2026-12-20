@@ -2,12 +2,12 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](https://github.com/amardeeplakshkar/awesome-no-signup-tools/pulls)
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/entries-104.svg)]()
+[![Entries](https://img.shields.io/badge/entries-107.svg)]()
 
-> No sign-up tools: 104 free online tools you can use instantly - no account, no sign-up, no credit card. Entries verified before listing, one line each.
+> No sign-up tools: 107 free online tools you can use instantly - no account, no sign-up, no credit card. Entries verified before listing, one line each.
 
 ## Why This List
-Everyone hates creating an account just to convert a file or remove a background. This list collects 104 free browser tools that work the moment you open them - no account, no sign-up, no credit card - covering photo editing, file conversion and everyday utilities. Each entry is verified to work without signing up before it is listed.
+Everyone hates creating an account just to convert a file or remove a background. This list collects 107 free browser tools that work the moment you open them - no account, no sign-up, no credit card - covering photo editing, file conversion and everyday utilities. Each entry is verified to work without signing up before it is listed.
 
 ## Contents
 - [Edit and Create](#edit-and-create)
@@ -132,6 +132,9 @@ Everyone hates creating an account just to convert a file or remove a background
 | [PixApply Schumann Resonance](https://pixapply.com/uygulama/schumann) | Play the 7.83 Hz Schumann resonance tone and compare frequencies, no account |
 | [PixApply Mosquito Repellent](https://pixapply.com/uygulama/mosquito-repellent) | Ultrasonic mosquito repellent that runs in the browser, no sign-up |
 | [PuzzleBindery Crossword Maker](https://puzzlebindery.com/crossword-maker) | Makes a printable crossword from your own words and clues, with an answer page and PDF, PNG or JPG download, no sign-up |
+| [Proof of Rent](https://proofofrent.com/) | Free rent receipt generator for landlords and tenants, no sign-up, no watermark, works entirely in the browser, print or save as PDF |
+| [UTM Builder](https://www.utm.bz/) | Free UTM link generator with bulk builder, checker, cleaner and QR codes, no sign-up, links saved in your browser |
+| [EveryTool.One](https://everytool.one) | 10,606 free browser tools for PDFs, images, data, text and more, no sign-up, no daily limit, nothing uploaded, works offline |
 
 ## Related Lists
 
