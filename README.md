@@ -65,6 +65,7 @@ Everyone hates creating an account just to convert a file or remove a background
 | [Free Unit Converter](https://free-unit-converter.web-free.site/) | Convert length, mass, temperature, volume and more across 17 categories and 200+ units in the browser, no sign-up |
 | [CubeUX](https://cubeux.com/) | Free local-first workspace to convert files, compress images and remove photo metadata in the browser, no sign-up |
 | [FeuTex WAV Bit Depth Converter](https://feutex.com/tools/wav-bit-depth/) | Convert a PCM or float WAV to 16-, 24- or 32-bit integer PCM in the browser without uploading the recording or signing up |
+| [Paper Size Chart & Pixel Calculator](https://yizhiweb.top/paper-sizes/) | Convert A, B, C, US and envelope paper sizes and get exact pixel dimensions at 72–600 DPI in the browser, no signup. |
 
 ## Quick Utilities
 | Tool | What it does |
