@@ -122,6 +122,7 @@ Everyone hates creating an account just to convert a file or remove a background
 | [Qiayan Tools](https://tools.qiayanai.com/) | Search a free toolbox for tasks such as checking subtitle timing, converting CSV to JSON and merging PDFs, with no sign-up |
 | [Bidbacker Voltage Drop Calculator](https://bidbacker.com/voltage-drop-calculator) | Free voltage drop calculator with NEC Table 8 resistance for copper or aluminum, single or three phase, with the 3% and 5% check and the smallest wire size, no sign-up |
 | [Bidbacker Conduit Fill Calculator](https://bidbacker.com/conduit-fill-calculator) | Free conduit fill calculator for mixed wire sizes in EMT, rigid, IMC, PVC and flex using NEC Chapter 9 tables, shows the smallest conduit size, no sign-up |
+| [Bidbacker Electrical Bid Calculator](https://bidbacker.com/electrical-bid-calculator) | Free electrical bid calculator that turns labor, material and overhead into a bid price and shows markup versus margin side by side, runs in the browser, no sign-up |
 | [Japanese Tea Label Decoder](https://www.prefecturestea.com/japanese-tea-label-decoder) | Decode 88 Japanese tea tin and packaging kanji terms, origin seals, and Reiwa dates in the browser with no sign-up |
 | [Zubaer Tools](https://tools.zubaer.com/) | 114 free browser tools for images, PDFs, maths and website checks, no sign-up, no ads, files stay on your device |
 | [Toolio](https://toolio.pongvn.com/) | 190+ free browser tools for PDFs, images, video and audio, no sign-up, no watermark, most run on your device |
