@@ -146,6 +146,7 @@ Everyone hates creating an account just to convert a file or remove a background
 | [PocketKit](https://pocketkit-tools.github.io/tools/) | 28 free browser tools for screenshots, EXIF removal, CSV, subtitles, ZIP and Notion exports, no sign-up, nothing uploaded, works offline |
 | [Detect AI Media](https://www.detectaimedia.com/) | Free AI content detector for images, video, voice and music, no sign-up, files never leave the browser |
 | [Small Biz Pricing Tools](https://dotorymook-studio.github.io/small-biz-pricing-tools/) | Free pricing, profit and invoice calculators for 38 US service trades - floor price, suggested quote, profit per hour and break-even, no sign-up |
+| [Sigzen AI Crawler Check](https://sigzenai.com/free-tools/ai-crawler-check) | Check whether a site's robots.txt lets sixteen named AI and search crawlers in, crawler by crawler, no sign-up |
 
 ## Related Lists
 
