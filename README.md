@@ -2,17 +2,17 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](https://github.com/amardeeplakshkar/awesome-no-signup-tools/pulls)
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/entries-121)]()
+[![Entries](https://img.shields.io/badge/entries-123)]()
 
-> No sign-up tools: 121 free online tools you can use instantly - no account, no sign-up, no credit card. Entries verified before listing, one line each.
+> No sign-up tools: 123 free online tools you can use instantly - no account, no sign-up, no credit card. Entries verified before listing, one line each.
 
 ## Why This List
-Everyone hates creating an account just to convert a file or remove a background. This list collects 121 free browser tools that work the moment you open them - no account, no sign-up, no credit card - covering photo editing, file conversion and everyday utilities. Each entry is verified to work without signing up before it is listed.
+Everyone hates creating an account just to convert a file or remove a background. This list collects 123 free browser tools that work the moment you open them - no account, no sign-up, no credit card - covering photo editing, file conversion and everyday utilities. Each entry is verified to work without signing up before it is listed.
 
 ## Contents
 - [Edit and Create](#edit-and-create) (25)
 - [Convert and Fix](#convert-and-fix) (18)
-- [Quick Utilities](#quick-utilities) (78)
+- [Quick Utilities](#quick-utilities) (80)
 - [Related Lists](#related-lists)
 - [Contributing](#contributing)
 - [License](#license)
@@ -33,7 +33,7 @@ Everyone hates creating an account just to convert a file or remove a background
 | [Olumino](https://olumino.app/) | Browser flashcards and notes with FSRS spaced repetition - free without an account |
 | [guitarist.tools](https://guitarist.tools) | Free open-source guitar practice studio with tab editing, stem separation and amp rigs in the browser |
 | [BitsWorkbench](https://bitsworkbench.org/) | Free classroom coding workbench for Blocks and Python with no logins |
-| [ClipKing.pro](https://clipking.pro/trim-video) | Trim videos in your browser - no upload, no sign-up, no watermark  |
+| [ClipKing.pro](https://clipking.pro/trim-video) | Trim videos in your browser - no upload, no sign-up, no watermark |
 | [Doc Tool Shed purchase order](https://doctoolshed.com/purchase-order/) | Prepare a purchase order with supplier details and item quantities in the browser without signing up. |
 | [Billsmith](https://billsmith.app/) | Make an invoice, estimate or receipt in the browser and download it as PDF or Word, no account |
 | [Hannes Free Music Tools](https://hannes-software.com/tools/) | Eight browser music tools with MIDI and SVG export and no account |
@@ -85,7 +85,7 @@ Everyone hates creating an account just to convert a file or remove a background
 | [StagePeek](https://stagepeek.live/) | Preview 2D & 3D concert seat views across 201 venues, no sign-up |
 | [CodaOne](https://codaone.ai/) | Detect AI-generated text instantly, no account needed |
 | [UtilVox](https://utilvox.com/) | 170+ free online tools for PDF, image, calculator and developer tasks, no sign-up required |
-| [Ant Games](https://antgames.ai/) | Play 4 free original browser games (3D warship builder, bridge physics sim, arena brawler, space roguelite) instantly -  no sign-up, nothing to install |
+| [Ant Games](https://antgames.ai/) | Play 4 free original browser games (3D warship builder, bridge physics sim, arena brawler, space roguelite) instantly - no sign-up, nothing to install |
 | [Digit Foundry Tools](https://digitfoundry.co.uk/tools/) | Free browser SEO and website checker tools with no sign-up |
 | [Agent Desk](https://yellowstake.com/tools/agent-desk) | Checks if a US insurance lead can be called, autodialed or texted now, citing TCPA and state law. |
 | [CSV Import Duplicate Header Check](https://kit.chcbz.net/tools/csv-import-header-collision-review/) | Find duplicate and blank CSV column names in the browser and export column positions without values. |
@@ -149,6 +149,8 @@ Everyone hates creating an account just to convert a file or remove a background
 | [Small Biz Pricing Tools](https://dotorymook-studio.github.io/small-biz-pricing-tools/) | Free pricing, profit and invoice calculators for 42 US service trades - floor price, suggested quote, profit per hour and break-even, no sign-up |
 | [Sigzen AI Crawler Check](https://sigzenai.com/free-tools/ai-crawler-check) | Check whether a site's robots.txt lets sixteen named AI and search crawlers in, crawler by crawler, no sign-up |
 | [SpokesX Video SEO Schema & Sitemap Generator](https://www.spokesx.com/tools/video-seo-schema-generator) | Generate and validate Google VideoObject JSON-LD, Clip key moments and Video XML Sitemap entries in the browser with no sign-up or upload |
+| [Free Tools AI](https://freetoolsai.site/) | 45 free browser tools for PDF, image, calculators and QR codes, no sign-up, no watermark, nothing uploaded |
+| [DistriScope](https://distriscope.com/) | Free statistics workspace for probability distributions and hypothesis tests, no sign-up, runs in the browser |
 
 ## Related Lists
 
