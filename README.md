@@ -146,7 +146,7 @@ Everyone hates creating an account just to convert a file or remove a background
 | [EveryTool.One](https://everytool.one) | 10,606 free browser tools for PDFs, images, data, text and more, no sign-up, no daily limit, nothing uploaded, works offline |
 | [PocketKit](https://pocketkit-tools.github.io/tools/) | 28 free browser tools for screenshots, EXIF removal, CSV, subtitles, ZIP and Notion exports, no sign-up, nothing uploaded, works offline |
 | [Detect AI Media](https://www.detectaimedia.com/) | Free AI content detector for images, video, voice and music, no sign-up, files never leave the browser |
-| [Small Biz Pricing Tools](https://dotorymook-studio.github.io/small-biz-pricing-tools/) | Free pricing, profit and invoice calculators for 38 US service trades - floor price, suggested quote, profit per hour and break-even, no sign-up |
+| [Small Biz Pricing Tools](https://dotorymook-studio.github.io/small-biz-pricing-tools/) | Free pricing, profit and invoice calculators for 40 US service trades - floor price, suggested quote, profit per hour and break-even, no sign-up |
 | [Sigzen AI Crawler Check](https://sigzenai.com/free-tools/ai-crawler-check) | Check whether a site's robots.txt lets sixteen named AI and search crawlers in, crawler by crawler, no sign-up |
 | [SpokesX Video SEO Schema & Sitemap Generator](https://www.spokesx.com/tools/video-seo-schema-generator) | Generate and validate Google VideoObject JSON-LD, Clip key moments and Video XML Sitemap entries in the browser with no sign-up or upload |
 
