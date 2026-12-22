@@ -10,9 +10,9 @@
 Everyone hates creating an account just to convert a file or remove a background. This list collects 118 free browser tools that work the moment you open them - no account, no sign-up, no credit card - covering photo editing, file conversion and everyday utilities. Each entry is verified to work without signing up before it is listed.
 
 ## Contents
-- [Edit and Create](#edit-and-create)
-- [Convert and Fix](#convert-and-fix)
-- [Quick Utilities](#quick-utilities)
+- [Edit and Create](#edit-and-create) (25)
+- [Convert and Fix](#convert-and-fix) (17)
+- [Quick Utilities](#quick-utilities) (76)
 - [Related Lists](#related-lists)
 - [Contributing](#contributing)
 - [License](#license)
@@ -40,7 +40,7 @@ Everyone hates creating an account just to convert a file or remove a background
 | [Slatebox](https://slatebox.com/) | Free open-source team canvas for diagrams, mind maps and presentations - guests join and edit without an account |
 | [Free Audio Editor](https://freeaudioeditor.online) | Trim, cut, merge and convert audio in the browser with nothing uploaded, no signup |
 | [Normal Map Generator](https://normal-map-generator.org) | Turn a height map, photo or pixel-art sprite into OpenGL or DirectX normal maps in the browser, free with no account |
-| [HotTakeChart](https://hottakechart.com) | Turn any topic into a 2x2 quadrant chart and export it as a HD PNG or animated short video, free with no sign-up | |
+| [HotTakeChart](https://hottakechart.com) | Turn any topic into a 2x2 quadrant chart and export it as a HD PNG or animated short video, free with no sign-up |
 | [ToHD](https://tohd.video/) | Free AI video upscaler that runs in your browser with no upload, no sign-up and no watermark |
 | [aiclip](https://clippingaifree.com/) | Clip long videos into 9:16 shorts in your browser with audio-peak detection, zero uploads, no watermark, and desktop FFmpeg export commands - free, no account |
 | [OnionSketch](https://onionsketch.com/) | Free 2D hand-drawn animation maker in the browser with onion skin and GIF or MP4 export, no account needed |
@@ -66,6 +66,7 @@ Everyone hates creating an account just to convert a file or remove a background
 | [CubeUX](https://cubeux.com/) | Free local-first workspace to convert files, compress images and remove photo metadata in the browser, no sign-up |
 | [FeuTex WAV Bit Depth Converter](https://feutex.com/tools/wav-bit-depth/) | Convert a PCM or float WAV to 16-, 24- or 32-bit integer PCM in the browser without uploading the recording or signing up |
 | [Paper Size Chart & Pixel Calculator](https://yizhiweb.top/paper-sizes/) | Convert A, B, C, US and envelope paper sizes and get exact pixel dimensions at 72–600 DPI in the browser, no signup. |
+| [SpokesX Video Transcript & SRT/VTT Converter](https://www.spokesx.com/tools/video-transcript-srt-vtt-converter) | Convert SubRip (.srt) and WebVTT (.vtt) subtitles both ways, shift cue timestamps in milliseconds, auto-time plain scripts, extract HTML transcripts and plan WCAG 2.2 audio-description pauses in the browser, no sign-up |
 
 ## Quick Utilities
 | Tool | What it does |
@@ -82,7 +83,7 @@ Everyone hates creating an account just to convert a file or remove a background
 | [BestJSON](https://bestjson.com/) | Format, validate and preview syntax repairs for JSON locally in the browser, free with no sign-up |
 | [Hookdeck Inspect](https://inspect.hookdeck.com) | Free webhook test URLs with no account |
 | [StagePeek](https://stagepeek.live/) | Preview 2D & 3D concert seat views across 201 venues, no sign-up |
-| [CodaOne](https://codaone.ai/) | Detect AI-generated text instantly, no account needed 
+| [CodaOne](https://codaone.ai/) | Detect AI-generated text instantly, no account needed |
 | [UtilVox](https://utilvox.com/) | 170+ free online tools for PDF, image, calculator and developer tasks, no sign-up required |
 | [Ant Games](https://antgames.ai/) | Play 4 free original browser games (3D warship builder, bridge physics sim, arena brawler, space roguelite) instantly -  no sign-up, nothing to install |
 | [Digit Foundry Tools](https://digitfoundry.co.uk/tools/) | Free browser SEO and website checker tools with no sign-up |
@@ -104,7 +105,7 @@ Everyone hates creating an account just to convert a file or remove a background
 | [DigiPocket Tools](https://digipockettools.com/) | 91 free browser tools and calculators that run on your device - no sign-up, no account, no usage limit |
 | [Pocket Tools](https://pockettools.in) | 64 free browser tools for PDFs, photos, invoices and developer tasks that run on your device and work offline - no account, no uploads |
 | [Temporary Mail](https://mail.4w.ink/) | Free disposable email inbox with random or custom addresses, multiple domains and automatic expiry, no sign-up |
-| [AllOnDevice](https://allondevice.app/) | 512 free browser tools for PDFs, images, text and data that run entirely on your device - no sign-up, no uploads, no watermarks | |
+| [AllOnDevice](https://allondevice.app/) | 512 free browser tools for PDFs, images, text and data that run entirely on your device - no sign-up, no uploads, no watermarks |
 | [eBay Fee Calculator](https://ebay-fee-calculator-xi.vercel.app/) | Free eBay fee calculator: final value fee by category on item plus shipping, profit after cost, with Shopify, Poshmark and Mercari calculators included. No sign-up. |
 | [TossFox](https://tossfox.com/) | Scan a QR code to send files, folders or text between two open browsers without an account |
 | [EU EPR Cost Calculator](https://eu-epr-cost-calculator-azure.vercel.app/) | Compare EU packaging EPR registration and eco-fee costs by country, no sign-up |
@@ -142,10 +143,12 @@ Everyone hates creating an account just to convert a file or remove a background
 | [Proof of Rent](https://proofofrent.com/) | Free rent receipt generator for landlords and tenants, no sign-up, no watermark, works entirely in the browser, print or save as PDF |
 | [UTM Builder](https://www.utm.bz/) | Free UTM link generator with bulk builder, checker, cleaner and QR codes, no sign-up, links saved in your browser |
 | [B2B Influencers](https://b2binfluencer.marketing/) | Search for creators, newsletters and podcasts by name or topic and check past brand mentions, free without signing up |
-| [EveryTool.One](https://everytool.one) | 10,606 free browser tools for PDFs, images, data, text and more, no sign-up, no daily limit, nothing uploaded, works offline | |
-| [PocketKit](https://pocketkit-tools.github.io/tools/) | 28 free browser tools for screenshots, EXIF removal, CSV, subtitles, ZIP and Notion exports, no sign-up, nothing uploaded, works offline | |
+| [EveryTool.One](https://everytool.one) | 10,606 free browser tools for PDFs, images, data, text and more, no sign-up, no daily limit, nothing uploaded, works offline |
+| [PocketKit](https://pocketkit-tools.github.io/tools/) | 28 free browser tools for screenshots, EXIF removal, CSV, subtitles, ZIP and Notion exports, no sign-up, nothing uploaded, works offline |
 | [Detect AI Media](https://www.detectaimedia.com/) | Free AI content detector for images, video, voice and music, no sign-up, files never leave the browser |
 | [Small Biz Pricing Tools](https://dotorymook-studio.github.io/small-biz-pricing-tools/) | Free pricing, profit and invoice calculators for 40 US service trades - floor price, suggested quote, profit per hour and break-even, no sign-up |
+| [Sigzen AI Crawler Check](https://sigzenai.com/free-tools/ai-crawler-check) | Check whether a site's robots.txt lets sixteen named AI and search crawlers in, crawler by crawler, no sign-up |
+| [SpokesX Video SEO Schema & Sitemap Generator](https://www.spokesx.com/tools/video-seo-schema-generator) | Generate and validate Google VideoObject JSON-LD, Clip key moments and Video XML Sitemap entries in the browser with no sign-up or upload |
 
 ## Related Lists
 
