@@ -142,6 +142,7 @@ Everyone hates creating an account just to convert a file or remove a background
 | [EveryTool.One](https://everytool.one) | 10,606 free browser tools for PDFs, images, data, text and more, no sign-up, no daily limit, nothing uploaded, works offline | |
 | [PocketKit](https://pocketkit-tools.github.io/tools/) | 28 free browser tools for screenshots, EXIF removal, CSV, subtitles, ZIP and Notion exports, no sign-up, nothing uploaded, works offline | |
 | [Detect AI Media](https://www.detectaimedia.com/) | Free AI content detector for images, video, voice and music, no sign-up, files never leave the browser |
+| [Small Biz Pricing Tools](https://dotorymook-studio.github.io/small-biz-pricing-tools/) | Free pricing, profit and invoice calculators for 38 US service trades - floor price, suggested quote, profit per hour and break-even, no sign-up |
 
 ## Related Lists
 
