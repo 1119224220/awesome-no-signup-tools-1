@@ -151,6 +151,7 @@ Everyone hates creating an account just to convert a file or remove a background
 | [SpokesX Video SEO Schema & Sitemap Generator](https://www.spokesx.com/tools/video-seo-schema-generator) | Generate and validate Google VideoObject JSON-LD, Clip key moments and Video XML Sitemap entries in the browser with no sign-up or upload |
 | [Free Tools AI](https://freetoolsai.site/) | 45 free browser tools for PDF, image, calculators and QR codes, no sign-up, no watermark, nothing uploaded |
 | [DistriScope](https://distriscope.com/) | Free statistics workspace for probability distributions and hypothesis tests, no sign-up, runs in the browser |
+| [BTCMox Fractional Kelly Calculator](https://www.btcmox.com/fractional-kelly-calculator/) | Compare fractional Kelly results and allocation caps in the browser without signing up |
 
 ## Related Lists
 
