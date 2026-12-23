@@ -2,17 +2,17 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](https://github.com/amardeeplakshkar/awesome-no-signup-tools/pulls)
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/entries-123)]()
+[![Entries](https://img.shields.io/badge/entries-126)]()
 
-> No sign-up tools: 123 free online tools you can use instantly - no account, no sign-up, no credit card. Entries verified before listing, one line each.
+> No sign-up tools: 126 free online tools you can use instantly - no account, no sign-up, no credit card. Entries verified before listing, one line each.
 
 ## Why This List
-Everyone hates creating an account just to convert a file or remove a background. This list collects 123 free browser tools that work the moment you open them - no account, no sign-up, no credit card - covering photo editing, file conversion and everyday utilities. Each entry is verified to work without signing up before it is listed.
+Everyone hates creating an account just to convert a file or remove a background. This list collects 126 free browser tools that work the moment you open them - no account, no sign-up, no credit card - covering photo editing, file conversion and everyday utilities. Each entry is verified to work without signing up before it is listed.
 
 ## Contents
 - [Edit and Create](#edit-and-create) (25)
-- [Convert and Fix](#convert-and-fix) (18)
-- [Quick Utilities](#quick-utilities) (80)
+- [Convert and Fix](#convert-and-fix) (20)
+- [Quick Utilities](#quick-utilities) (81)
 - [Related Lists](#related-lists)
 - [Contributing](#contributing)
 - [License](#license)
@@ -54,6 +54,7 @@ Everyone hates creating an account just to convert a file or remove a background
 | [PDF24 Tools](https://tools.pdf24.org/) | Merge, split and convert PDFs for free |
 | [FreeWebApp PDF Signature Checker](https://freewebapp.pages.dev/pdf-signature-checker) | Verify PDF digital signatures and inspect signature details in the browser, no account |
 | [iLovePDF](https://www.ilovepdf.com/) | Merge, split, compress PDFs free |
+| [CompressPDF.dev](https://compresspdf.dev/) | Compress PDFs locally in your browser, files never leave your device, no account |
 | [CloudConvert](https://cloudconvert.com/) | Convert 200+ file formats online |
 | [Convertio](https://convertio.co/) | Convert files without installing software |
 | [EZGif](https://ezgif.com/) | Make, crop, resize animated GIFs |
