@@ -154,6 +154,7 @@ Everyone hates creating an account just to convert a file or remove a background
 | [Free Tools AI](https://freetoolsai.site/) | 45 free browser tools for PDF, image, calculators and QR codes, no sign-up, no watermark, nothing uploaded |
 | [DistriScope](https://distriscope.com/) | Free statistics workspace for probability distributions and hypothesis tests, no sign-up, runs in the browser |
 | [BTCMox Fractional Kelly Calculator](https://www.btcmox.com/fractional-kelly-calculator/) | Compare fractional Kelly results and allocation caps in the browser without signing up |
+| [Brisk Atlas](https://briskatlas.com/) | Free supplier scorecard and vendor comparison matrix with weighted criteria, pass/fail must-have gates, weight breakpoint analysis and Excel/CSV templates, no sign-up |
 
 ## Related Lists
 
